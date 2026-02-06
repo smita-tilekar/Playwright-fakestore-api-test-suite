@@ -1,0 +1,19 @@
+
+[
+    {
+    "username": "mor_2314",
+    "password": "83r5^_",
+    "expected_code":201
+},
+{
+    "username": "smita",
+    "password": "",
+    "expected_code":400
+},
+{
+    "username": "",
+    "password": "test123",
+    "expected_code":400
+  }
+ 
+]

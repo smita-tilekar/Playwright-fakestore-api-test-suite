@@ -1,0 +1,27 @@
+[
+{
+
+            
+    "id": 21,
+    "title": "test21",
+    "price": 0.1,
+    "description": "test21desc",
+    "category": "test 21 category",
+    "image": "http://example.com",
+    "expected_code": 201
+
+    
+} ,
+{
+
+            
+    "id": 22,
+    "title": "test22 title",
+    "price": 0.1,
+    "description": "test22 desc",
+    "category": "test 22 category",
+    "image": "http://example.com",
+    "expected_code": 201
+    
+} 
+] 

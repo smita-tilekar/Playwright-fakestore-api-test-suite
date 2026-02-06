@@ -1,0 +1,65 @@
+[
+  {
+    "id": "abc",
+    "title": "bad id type",
+    "price": 10.5,
+    "description": "id is a non-numeric string",
+    "category": "test category",
+    "image": "http://example.com",
+    "expected_code": 201
+  },
+  {
+    "id": 23,
+    "title": "",
+    "price": 10.5,
+    "description": "title is empty",
+    "category": "test category",
+    "image": "http://example.com",
+    "expected_code": 201
+  },
+  {
+    "id": 24,
+    "title": "missing price",
+    "price": "abc",
+    "description": "price is not a number",
+    "category": "test category",
+    "image": "http://example.com",
+    "expected_code": 201
+  },
+  {
+    "id": 25,
+    "title": "negative price",
+    "price": -1,
+    "description": "price is negative",
+    "category": "test category",
+    "image": "http://example.com",
+    "expected_code": 201
+  },
+  {
+    "id": 26,
+    "title": "empty description",
+    "price": 10.5,
+    "description": "",
+    "category": "test category",
+    "image": "http://example.com",
+    "expected_code": 201
+  },
+  {
+    "id": 27,
+    "title": "empty category",
+    "price": 10.5,
+    "description": "category is empty",
+    "category": "",
+    "image": "http://example.com",
+    "expected_code": 201
+  },
+  {
+    "id": 28,
+    "title": "invalid image",
+    "price": 10.5,
+    "description": "image is not a URL",
+    "category": "test category",
+    "image": "not-a-url",
+    "expected_code": 201
+  }
+]
